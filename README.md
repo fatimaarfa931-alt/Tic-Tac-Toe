@@ -10,7 +10,8 @@ A graphical Tic Tac Toe game built with Python's `tkinter` library, featuring an
 * 📊 **Live scoreboard**
 
 How to Run
-python tic_tac_toe.py
+python tic_tac_toe.py 
+Demo Link:https://resplendent-llama-840153.netlify.app/
 
 ##License
 Free to use and modify. ✨
@@ -23,6 +24,6 @@ The AI opponent uses the Minimax algorithm — it recursively simulates every po
 
 ## Installation
 ```bash
-git clone [https://github.com/ayeshajavid91-star/tic-tac-toe-python.git](https://github.com/ayeshajavid91-star/tic-tac-toe-python.git)
+git clone [https://github.com/fatimaarfa931-alt/Tic-Tac-Toe/edit/main/README.md](https://github.com//fatimaarfa931-alt/Tic-Tac-Toe/edit/main/README.md)
 cd tic-tac-toe-python
 pip install -r requirements.txt
