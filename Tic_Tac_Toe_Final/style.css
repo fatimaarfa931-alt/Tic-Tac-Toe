@@ -1,0 +1,148 @@
+:root {
+    --bg-main: #0f172a;
+    --bg-card: #1e293b;
+    --bg-cell: #1e293b;
+    --border-color: #334155;
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --x-color: #38bdf8;
+    --o-color: #f472b6;
+    --highlight: #22c55e;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.control-panel {
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.mode-selector {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mode-selector label {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.mode-selector select {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 1rem;
+    outline: none;
+    cursor: pointer;
+}
+
+.status-display {
+    background-color: var(--bg-main);
+    text-align: center;
+    padding: 15px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border: 1px solid var(--border-color);
+}
+
+.status-display.turn-x {
+    color: var(--x-color);
+}
+
+.status-display.turn-o {
+    color: var(--o-color);
+}
+
+.status-display.win {
+    color: var(--highlight);
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--bg-main);
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    border: 1px solid var(--border-color);
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    background-color: var(--border-color);
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.cell {
+    background-color: var(--bg-cell);
+    aspect-ratio: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.cell:hover {
+    background-color: #2a3a50;
+}
+
+.cell.x {
+    color: var(--x-color);
+}
+
+.cell.o {
+    color: var(--o-color);
+}
+
+.reset-btn {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.reset-btn:hover {
+    background-color: #2a3a50;
+}
+
+.reset-btn:active {
+    transform: scale(0.98);
+}
